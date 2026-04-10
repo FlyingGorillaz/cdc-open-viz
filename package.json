@@ -94,7 +94,7 @@
     "vite-plugin-css-injected-by-js": "^2.4.0",
     "vite-plugin-md": "^0.22.5",
     "vite-plugin-svgr": "^4.2.0",
-    "vitest": "^3.1.0",
+    "vitest": "^4.1.4",
     "whatwg-fetch": "^3.6.20"
   },
   "homepage": "https://cdcgov.github.io/cdc-open-viz",
@@ -109,7 +109,7 @@
   },
   "private": true,
   "resolutions": {
-    "storybook": "10.1.11",
+    "storybook": "10.2.10",
     "esbuild": "^0.25.0",
     "jackspeak": "^2.3.6",
     "js-yaml": "^4.1.1",
